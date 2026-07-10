@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 忽略海量数据，但保留极小样本 (稍后创建)
+data/*.csv
+!data/sample_train.csv
+
+# 忽略模型权重文件 (通过 Release 发布)
+model/*.pth
+model/*.pkl
+model/*.bin
+
+# 忽略程序运行产物
+output/
+code/src/weekly_report.csv
+code/src/*.png
+code/src/*.log
+
+# 系统与环境文件
+.DS_Store
+.env
+venv/
