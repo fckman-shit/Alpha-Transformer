@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  app:
+    
+    build: .
+    image: alpha-quant:latest
+    container_name: quant_engine
+    
+    volumes:
+      
+      - .:/app  
+    
+    working_dir: /app
+    
+    # 启动命令
+    command: /bin/bash test.sh 
+    
+    
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
