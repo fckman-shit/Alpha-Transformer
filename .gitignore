@@ -22,3 +22,9 @@ code/src/*.log
 .DS_Store
 .env
 venv/
+
+# deploy backups (created by deploy.ps1)
+temp/
+
+# model archives
+model/*.zip
